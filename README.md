@@ -1,21 +1,23 @@
-# Assignment Templates (Assignment title here)
+### 1.
+- Create ECR
+- ECR must be encrypted with your own KMS Key.
+- Upload your Docker image(frontend,backend).
+- Show the image scanned result.
+- Also configure Life Cycle policy to delete untagged ECR Images older than 1 month.
 
-This is a template repo which can be used by trainers to use as a template for assignment repos of interns. Assignment description.
+### 2. 
+- Deploy your frontend application and backend application in ECS using EC2 launch type
+- Use Images from ECR
+- Network Mode: awsvpc
+- Use Service Connect to connect your frontend to backend 
+- Browse your Frontend with endpoint frontend.<yourname>.devsec………….
+- (should direct http to https)
 
-## Deadline
+### 3. Using Terraform
+- FE: S3 + Cloudfront (URL: frontend.<yourname>.devsec………….)
+- BE: Deploy ECS Fargate using task definition, ECS Service, ALB(Public Subnets) (URL: backend.<yourname>.devsec………….)
+- DB: RDS
+- Show your application browsing via Route53 (frontend, backends)
 
-
-
-## How to submit assignment
-
-Submit screenshots in the materials directory
-
-## This consists of two directories:
-
-1. materials - for uploading screenshots and docs of the given assignments
-2. code - when the assignments consists of code, need to upload in this directory.
-
-## NOTES:
-
-- Assignment should be submitted by the deadline set up by the trainers.
-- Trainers will grade your assignment via github classroom.
+## Bonus: 
+- For Q3. Deploy your BE in private subnet, ECS Fargate using task definition, ECS Service, ALB(Private Subnets) (URL: backend.<yourname>.devsec………….)
