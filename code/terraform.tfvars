@@ -1,0 +1,10 @@
+vpc_id              = "vpc-0b264089866467daa"
+creator             = "krishna"
+subnet_ids          = ["subnet-0107e7ec8f1ff8dc6", "subnet-092775186223b72ed", "subnet-08d47f32b9526825b"]
+domain_name         = "krishnapathak.devsecops.prajeshpradhan.com.np"
+alias_name          = "frontend.krishnapathak.devsecops.prajeshpradhan.com.np"
+acm_certificate_arn = "arn:aws:acm:us-east-1:702865854817:certificate/42ba49f8-bfb0-4b86-b54d-d936984fa73b"
+public_subnet       = "subnet-0107e7ec8f1ff8dc6"
+bucket_name         = "krishna-ecs-fargate-bucket"
+backend1_subdomain  = "backend1"
+backend2_subdomain  = "backend2"
