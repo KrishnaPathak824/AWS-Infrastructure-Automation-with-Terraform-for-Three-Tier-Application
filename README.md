@@ -1,29 +1,15 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/OYajHo4x)
+# AWS Infrastructure Automation with Terraform for Three-Tier Application:
 
-### 1.
+**_Technologies used: Terraform, AWS (ECS, ALB, RDS, S3, CloudFront, Route53, Secrets Manager)_**
 
-- Create ECR
-- ECR must be encrypted with your own KMS Key.
-- Upload your Docker image(frontend,backend).
-- Show the image scanned result.
-- Also configure Life Cycle policy to delete untagged ECR Images older than 1 month.
+### • Architected AWS infrastructure for a full-stack web application using ECS, S3 static hosting, and Route53 for DNS management.
 
-### 2.
+### • Developed Terraform infrastructure with containerized backend services and Application Load Balancer for traffic distribution.
 
-- Deploy your frontend application and backend application in ECS using EC2 launch type
-- Use Images from ECR
-- Network Mode: awsvpc
-- Use Service Connect to connect your frontend to backend
-- Browse your Frontend with endpoint frontend.<yourname>.devsec………….
-- (should direct http to https)
+### • Implemented S3 static website hosting with CloudFront CDN for global content distribution and improved frontend performance.
 
-### 3. Using Terraform
+### • Configured secure database architecture using RDS PostgreSQL and AWS Secrets Manager for credential management.
 
-- FE: S3 + Cloudfront (URL: frontend.<yourname>.devsec………….)
-- BE: Deploy ECS Fargate using task definition, ECS Service, ALB(Public Subnets) (URL: backend.<yourname>.devsec………….)
-- DB: RDS
-- Show your application browsing via Route53 (frontend, backends)
+### • Automated end-to-end deployment with Route53 DNS routing and CloudFront cache optimization for enhanced user experience.
 
-## Bonus:
-
-- For Q3. Deploy your BE in private subnet, ECS Fargate using task definition, ECS Service, ALB(Private Subnets) (URL: backend.<yourname>.devsec………….)
+### • Applied best security practices including KMS encryption and version-controlled infrastructure using modular Terraform approach.

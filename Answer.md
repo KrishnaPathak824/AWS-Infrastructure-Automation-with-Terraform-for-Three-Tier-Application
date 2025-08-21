@@ -1333,11 +1333,11 @@ aws ecs execute-command \
 
 ![alt text](materials/image4.png)
 
-![alt text](materials/image5.png)
+![alt text](materials/image6.png)
 
 - Comments could also be added to the blogs.
 
-![alt text](materials/image6.png)
+![alt text](materials/image7.png)
 
 - The blogs were running successfully and the frontend service was able to access the backend services using the route53 records by the alb listener rules.
 

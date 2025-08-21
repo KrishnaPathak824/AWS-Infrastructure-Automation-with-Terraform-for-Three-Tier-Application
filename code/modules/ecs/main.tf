@@ -217,11 +217,20 @@ resource "aws_iam_policy" "ecs_task_ssm_access" {
           "ssmmessages:CreateDataChannel",
           "ssmmessages:OpenControlChannel",
           "ssmmessages:OpenDataChannel",
-          "logs:CreateLogStream",
-          "logs:PutLogEvents"
         ],
         Resource = "*"
       },
+      {
+        {
+          Effect    = "Allow"
+        Action    = [
+          "logs:CreateLogStream",
+          "logs:PutLogEvents",
+          "logs:DescribeLogStreams"
+        ]
+        Resource  = "arn:aws:logs:us-east-1:*:log-group:/aws/ecs/*"
+      }
+      }
       {
         Effect   = "Allow"
         Action   = ["secretsmanager:GetSecretValue"]
@@ -264,6 +273,14 @@ resource "aws_ecs_task_definition" "ecs_task_definition_be1" {
         }
       ]
       environment = var.backend1_env_vars
+      logConfiguration {
+      logDriver = "awslogs"
+      options = {
+        "awslogs-group"         = var.logs_name
+        "awslogs-stream-prefix" = "ecs"
+        "awslogs-region"        = "us-east-1"
+      }
+    }
     }
   ])
 }
@@ -288,9 +305,14 @@ resource "aws_ecs_task_definition" "ecs_task_definition_be2" {
         }
       ]
       environment = var.backend2_env_vars
-      executeCommandConfiguration = {
-        logging = "DEFAULT"
+      logConfiguration {
+      logDriver = "awslogs"
+      options = {
+        "awslogs-group"         = var.logs_name
+        "awslogs-stream-prefix" = "ecs"
+        "awslogs-region"        = "us-east-1"
       }
+    }
     }
   ])
 }

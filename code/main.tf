@@ -7,6 +7,7 @@ module "ecs" {
   db_instance_arn       = module.rds.db_instance_arn
   certificate_arn       = var.acm_certificate_arn
   domain_name           = var.domain_name
+  logs_name            = var.logs_name
 }
 
 module "s3" {
@@ -14,6 +15,10 @@ module "s3" {
   bucket_name                           = var.bucket_name
   cloudfront_origin_access_identity_arn = module.cloudfront.origin_access_arn
   creator                               = var.creator
+}
+
+module "cloudwatch" {
+  source = "./modules/cloudwatch"
 }
 
 module "cloudfront" {
