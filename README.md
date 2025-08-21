@@ -1,6 +1,10 @@
 # AWS Infrastructure Automation with Terraform for Three-Tier Application:
 
+To check the steps visit [Answer.md](./Answer.md).
+
 **_Technologies used: Terraform, AWS (ECS, ALB, RDS, S3, CloudFront, Route53, Secrets Manager)_**
+
+---
 
 ### • Architected AWS infrastructure for a full-stack web application using ECS, S3 static hosting, and Route53 for DNS management.
 
